@@ -1,143 +1,121 @@
-# AutoFix Workshop Management
+<div align="center">
+  <img src="./public/favicon.ico" alt="AutoFix Logo" width="64" />
+  <h1>AutoFix — Workshop Management</h1>
+  <p><a href="#english">English</a> | <a href="#español">Español</a></p>
+</div>
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <img src="./docs/screenshots/autofix_1.png" alt="AutoFix - Workshop Management" width="85%" />
+</p>
 
 ---
+
+<a name="english"></a>
 
 ## English
 
-### Table of Contents
+Web application for **AutoFix**, an auto repair workshop management panel built with React 19, TypeScript, TailwindCSS v4, and Zustand.
 
-- [About the Project](#about-the-project)
-- [Live Demo](#live-demo)
-- [Tech Stack](#tech-stack)
-- [Key Features](#key-features)
-- [Roadmap](#roadmap)
-- [Local Installation](#local-installation)
+**Live Demo:** [autofix.thepuchadesproject.com](https://autofix.thepuchadesproject.com)
 
----
+### What the project does
 
-### About the Project
-
-AutoFix Workshop Management is a web application designed for auto repair shops. It helps manage vehicle and customer intake, track repair orders, update status, and handle repair records directly in the browser with local storage persistence.
-
-### Live Demo
-
-- [autofix.thepuchadesproject.com](https://autofix.thepuchadesproject.com)
+This repository contains a front-end application to manage vehicle intake and repair orders in a workshop. You can register vehicles with owner contact details, entry date, and issue description, validate form fields in real time, edit or remove existing records, receive toast notifications for every action, and keep all data saved in the browser with `localStorage`.
 
 ### Tech Stack
 
-- **React 19** - UI component library
-- **TypeScript** - Type safety and maintainability
-- **TailwindCSS (v4)** - Utility-first styling
-- **Vite** - Build tool and development server
-- **Zustand** - Global state management with Redux DevTools support
-- **React Hook Form** - Form state and validation
-- **React-Toastify** - User feedback notifications
-
-### Key Features
-
-- Register vehicles with owner and repair details.
-- Validate input fields with clear error messages.
-- Manage repair status with full CRUD operations (create, read, edit, delete).
-- Visual toast alerts for user actions.
-- Local storage persistence to keep data across sessions.
+* **Framework & Library:** React 19, Vite
+* **Language:** TypeScript
+* **State Management:** Zustand (with `devtools` and `persist` middleware)
+* **Forms & Validation:** React Hook Form
+* **Styling:** TailwindCSS v4 (`@tailwindcss/vite`), `tailwind-scrollbar`
+* **Notifications & Utilities:** React-Toastify, `uuid`
+* **Linting:** Oxlint
 
 ### Roadmap
 
-- [x] Initial project setup (Vite, React 19, TypeScript, TailwindCSS v4).
-- [x] Base layout and TailwindCSS UI components.
-- [x] Form integration and typing with React Hook Form.
-- [x] Error alert component for form validation.
-- [x] Zustand store creation with TypeScript and Redux DevTools.
-- [x] Vehicle repair list and detailed order cards.
-- [x] Edit mode synchronization with form fields.
-- [x] Delete action with confirmation.
-- [x] Toast notifications with React-Toastify.
-- [x] LocalStorage synchronization for Zustand store.
+- [x] Initial project setup with Vite, React 19, TypeScript, and TailwindCSS v4
+- [x] Responsive two-column layout and UI components
+- [x] Vehicle registration form with React Hook Form validation and reusable error alerts
+- [x] Typed Zustand store with `uuid` generation, Redux DevTools, and `localStorage` persistence
+- [x] Vehicle list with custom scrollbar and detailed repair order cards
+- [x] Edit mode synchronization between the store (`activeId`) and form fields
+- [x] Record deletion and visual toast notifications with React-Toastify
 
 ### Local Installation
 
-1. Clone the repository:
+1. Clone this repository:
    ```bash
    git clone https://github.com/ThePuchadesProject/autofix-zustand.git
    cd autofix-zustand
    ```
+
 2. Install dependencies:
    ```bash
    npm install
    ```
+
 3. Start the development server:
    ```bash
    npm run dev
    ```
+   The application will run locally at `http://localhost:5173`.
 
 ---
+
+<a name="español"></a>
 
 ## Español
 
-### Índice
+Aplicación web para **AutoFix**, un panel de gestión y seguimiento para talleres mecánicos construido con React 19, TypeScript, TailwindCSS v4 y Zustand.
 
-- [Acerca del Proyecto](#acerca-del-proyecto)
-- [Demo en Vivo](#demo-en-vivo)
-- [Stack Tecnológico](#stack-tecnológico)
-- [Funcionalidades Principales](#funcionalidades-principales)
-- [Hoja de Ruta](#hoja-de-ruta)
-- [Instalación Local](#instalación-local)
+**Demo en vivo:** [autofix.thepuchadesproject.com](https://autofix.thepuchadesproject.com)
 
----
+### Qué hace el proyecto
 
-### Acerca del Proyecto
+Este repositorio contiene una aplicación frontend para gestionar la recepción de vehículos y las órdenes de reparación de un taller. Permite registrar vehículos con los datos del propietario, fecha de entrada y descripción de la avería, validar los campos del formulario en tiempo real, editar o eliminar registros existentes, mostrar notificaciones visuales en cada acción y conservar todos los datos en el navegador mediante `localStorage`.
 
-AutoFix Workshop Management es una aplicación web pensada para talleres mecánicos. Permite gestionar la recepción de vehículos y clientes, realizar el seguimiento de las órdenes de trabajo, actualizar su estado y administrar registros de reparación directamente en el navegador con persistencia local.
+### Tech Stack
 
-### Demo en Vivo
+* **Framework y Librería:** React 19, Vite
+* **Lenguaje:** TypeScript
+* **Gestión de Estado:** Zustand (con middlewares `devtools` y `persist`)
+* **Formularios y Validación:** React Hook Form
+* **Estilos:** TailwindCSS v4 (`@tailwindcss/vite`), `tailwind-scrollbar`
+* **Notificaciones y Utilidades:** React-Toastify, `uuid`
+* **Linting:** Oxlint
 
-- [autofix.thepuchadesproject.com](https://autofix.thepuchadesproject.com)
+### Roadmap
 
-### Stack Tecnológico
+- [x] Configuración inicial del proyecto con Vite, React 19, TypeScript y TailwindCSS v4
+- [x] Maquetación responsive en dos columnas y componentes de interfaz
+- [x] Formulario de registro con validación mediante React Hook Form y componente de error reutilizable
+- [x] Store tipado con Zustand, generación de IDs con `uuid`, Redux DevTools y persistencia en `localStorage`
+- [x] Listado de vehículos con scroll personalizado y tarjetas detalladas de órdenes de reparación
+- [x] Sincronización del modo edición entre el store (`activeId`) y los campos del formulario
+- [x] Eliminación de registros y notificaciones visuales con React-Toastify
 
-- **React 19** - Librería para la interfaz de usuario
-- **TypeScript** - Tipado estático y robustez
-- **TailwindCSS (v4)** - Estilos con clases utilitarias
-- **Vite** - Servidor de desarrollo y empaquetador
-- **Zustand** - Gestión de estado global ligera con soporte para Redux DevTools
-- **React Hook Form** - Manejo y validación de formularios
-- **React-Toastify** - Alertas visuales y notificaciones
+### Instalación local
 
-### Funcionalidades Principales
-
-- Registro de vehículos con datos del cliente y detalles de avería/reparación.
-- Validación de campos con mensajes de error claros.
-- Gestión completa de órdenes de reparación (crear, listar, editar y eliminar).
-- Notificaciones visuales en pantalla para acciones clave.
-- Persistencia de datos en localStorage para conservar los registros.
-
-### Hoja de Ruta
-
-- [x] Configuración inicial del proyecto (Vite, React 19, TypeScript, TailwindCSS v4).
-- [x] Maquetación base y componentes de interfaz con TailwindCSS.
-- [x] Integración y tipado de formularios con React Hook Form.
-- [x] Componente para mensajes de error en validaciones.
-- [x] Creación y tipado del Store con Zustand y conexión con Redux DevTools.
-- [x] Listado de reparaciones y tarjetas de información de órdenes.
-- [x] Sincronización del formulario en modo edición.
-- [x] Eliminación de registros con confirmación.
-- [x] Alertas y notificaciones visuales con React-Toastify.
-- [x] Persistencia de datos del store en localStorage.
-
-### Instalación Local
-
-1. Clonar el repositorio:
+1. Clona este repositorio:
    ```bash
    git clone https://github.com/ThePuchadesProject/autofix-zustand.git
    cd autofix-zustand
    ```
-2. Instalar dependencias:
+
+2. Instala las dependencias:
    ```bash
    npm install
    ```
-3. Iniciar el entorno de desarrollo:
+
+3. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
    ```
+   La aplicación estará disponible localmente en `http://localhost:5173`.
+
+---
+
+## Author / Autor
+
+* **The Puchades Project** - [thepuchadesproject.com](https://thepuchadesproject.com)
